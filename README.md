@@ -4,6 +4,16 @@ Learn Anything es una habilidad de tutoría adaptativa para Codex, Claude Code, 
 
 Esta es la edición en español de Learn Anything, creado por Nar / 那不然. Puedes usar, modificar y redistribuir el proyecto con la licencia MIT. Al redistribuirlo total o sustancialmente, conserva el aviso de derechos de autor y el texto de la licencia. [Repositorio original](https://github.com/Nar101/learn-anything)
 
+## Uso en ChatGPT
+
+Descarga el ZIP de la rama chatgpt-skill: https://github.com/Marco035xd/learn-anything-es/archive/refs/heads/chatgpt-skill.zip
+
+Si tu cuenta ofrece importación de Skills personalizadas, importa el paquete de la habilidad (descomprime y vuelve a empaquetar la carpeta si el importador requiere SKILL.md en la raíz). La disponibilidad y la interfaz pueden variar. En caso contrario puedes adjuntar SKILL.md y sus referencias en un proyecto de ChatGPT y pedir que siga el protocolo; esto no equivale a instalar una Skill nativa.
+
+Ejemplo: "Usa learn-anything para enseñarme C# desde cero. Evalúa mis respuestas y guarda mi progreso al terminar."
+
+El estado de un curso se conserva en el chat o en un archivo exportado; para continuar en otro chat, adjunta ese archivo si el estado no está disponible.
+
 ## Elige cómo quieres aprender
 
 Después de instalar la habilidad, describe tu objetivo con tus propias palabras.
