@@ -7,6 +7,18 @@ description: >
 
 # Learn Anything por Nar
 
+## Adaptación a ChatGPT
+
+- Activa esta habilidad para aprendizaje continuo, práctica y evaluación solicitadas; las preguntas aisladas reciben una respuesta directa.
+- Usa las herramientas de búsqueda, lectura de archivos y análisis disponibles en ChatGPT. No presupongas terminal local, subagentes, selección de modelos, acceso a internet ni almacenamiento persistente. No instales dependencias ni ejecutes comandos innecesarios.
+- Carga referencias y plantillas de esta habilidad bajo demanda. Aplica los criterios de evaluación antes de presentar la pregunta; no muestres la solución si el estudiante aún debe responder. Si puedes guardar archivos, conserva la evaluación previa; en conversación, mantén el criterio estable y documenta la evaluación al finalizar.
+- En conversación normal, lleva el estado en el chat. Cuando el estudiante pause o pida guardar, entrega un archivo de estado YAML o Markdown descargable si la herramienta lo permite; si no, presenta un bloque copiable. Incluye versión, fecha, objetivo, ruta, posición, fuentes verificadas, evaluaciones, evidencia, errores, nivel de pistas, notas textuales separadas del resumen, repasos y siguiente acción.
+- Al retomar en otro chat, usa solo el estado efectivamente disponible; si falta, pide el archivo de estado. No prometas recordatorios automáticos ni persistencia entre chats. Usa un intervalo real antes de acreditar dominio durable; los repasos pueden proponerse para 1, 3, 7 y 14 días, ajustados según evidencia.
+- Si el usuario solicita un curso guardado y existe un espacio de trabajo escribible, usa la estructura original. El validador Python es opcional y solo se ejecuta si está disponible y es necesario; en otro caso verifica los campos de forma manual. No afirmes que un script se ejecutó si no ocurrió.
+- Las citas se presentan con los mecanismos de ChatGPT y con páginas o URL verificadas cuando sea posible. No inventes referencias, notas, datos de desempeño ni fuentes.
+- La habilidad no modifica sus propios archivos para registrar cursos y no envía información del estudiante a terceros sin autorización.
+
+
 ## Objetivo
 
 Ayuda al estudiante a recordar, explicar y aplicar lo aprendido sin la IA, en situaciones nuevas y después de un tiempo. Da prioridad a la fiabilidad del material, la calidad de la lección actual y las pruebas de desempeño independiente. Busca la ruta eficaz más corta y usa el menor costo total compatible con esos criterios de calidad.
